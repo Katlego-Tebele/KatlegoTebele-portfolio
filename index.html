@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Katlego Tebele – 4th Year IT Student specialising in Network Engineering & Cybersecurity at TUT." />
+  <meta name="keywords" content="Katlego Tebele, cybersecurity, network engineering, IT student, TUT, portfolio" />
+  <meta name="author" content="Katlego Tebele" />
+  <meta property="og:title" content="Katlego Tebele | Portfolio" />
+  <meta property="og:description" content="Network Engineering & Cybersecurity enthusiast building secure, reliable technology solutions." />
+  <meta property="og:type" content="website" />
+  <title>Katlego Tebele | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Skip to main content (accessibility) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div id="loader" role="status" aria-label="Loading">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-icon"><i class="fas fa-shield-alt"></i></div>
+      <p class="loader-text">Initialising...</p>
+    </div>
+  </div>
+
+  <!-- ===== SCROLL TO TOP ===== -->
+  <button id="scrollTop" aria-label="Scroll to top" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="Katlego Tebele home">
+        <span class="logo-bracket">&lt;</span>KT<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" role="list" id="navLinks">
+        <li><a href="#hero"         class="nav-link active" aria-current="page">Home</a></li>
+        <li><a href="#about"        class="nav-link">About</a></li>
+        <li><a href="#skills"       class="nav-link">Skills</a></li>
+        <li><a href="#projects"     class="nav-link">Projects</a></li>
+        <li><a href="#education"    class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#experience"   class="nav-link">Experience</a></li>
+        <li><a href="#contact"      class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <main id="main-content">
+  <section id="hero" aria-label="Hero section">
+    <canvas id="networkCanvas" aria-hidden="true"></canvas>
+    <div class="hero-floating-icons" aria-hidden="true">
+      <i class="fas fa-shield-alt fi fi-1"></i>
+      <i class="fas fa-network-wired fi fi-2"></i>
+      <i class="fas fa-lock fi fi-3"></i>
+      <i class="fas fa-server fi fi-4"></i>
+      <i class="fas fa-code fi fi-5"></i>
+      <i class="fab fa-java fi fi-6"></i>
+      <i class="fas fa-cloud fi fi-7"></i>
+      <i class="fas fa-bug fi fi-8"></i>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, World! 👋</p>
+        <h1 class="hero-name">Hi, I'm <span class="highlight">Katlego Tebele</span></h1>
+        <h2 class="hero-title">
+          <span class="typed-wrapper">
+            <span id="typedText"></span><span class="cursor">|</span>
+          </span>
+        </h2>
+        <p class="hero-intro">
+          I am passionate about building secure, reliable, and innovative technology solutions.
+          My interests include cybersecurity, networking, cloud technologies, Java development,
+          and solving real-world problems through software.
+        </p>
+        <div class="hero-buttons">
+          <a href="assets/Katlego_Tebele_CV.pdf" download class="btn btn-primary" aria-label="Download CV">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+          <a href="#contact" class="btn btn-outline" aria-label="Contact me">
+            <i class="fas fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="mailto:ktebele59@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://www.linkedin.com/in/katlego-tebele-234595308" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="tel:0836912797" aria-label="Phone"><i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="hero-image-ring"></div>
+        <div class="hero-image-ring ring2"></div>
+        <div class="hero-image">
+<img src="images/katlego.jpeg" alt="Katlego Tebele profile photo">          
+           
+        </div>
+        <div class="hero-badge badge-1"><i class="fas fa-shield-alt"></i> Cybersecurity</div>
+        <div class="hero-badge badge-2"><i class="fas fa-network-wired"></i> Networking</div>
+        <div class="hero-badge badge-3"><i class="fab fa-java"></i> Java Dev</div>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Get to know me</p>
+        <h2 id="about-heading" class="section-title">About <span class="highlight">Me</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-col fade-in-left">
+          <div class="about-img-wrap">
+            <img src="images/profile.jpg" alt="Katlego Tebele" onerror="this.style.display='none'" />
+            <div class="about-img-placeholder" aria-hidden="true"><i class="fas fa-user-circle"></i></div>
+            <div class="about-img-accent"></div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card"><span class="stat-num" data-target="4">0</span><span class="stat-label">Years Study</span></div>
+            <div class="stat-card"><span class="stat-num" data-target="4">0</span><span class="stat-label">Projects Built</span></div>
+            <div class="stat-card"><span class="stat-num" data-target="10">0</span><span class="stat-label">Technologies</span></div>
+          </div>
+        </div>
+        <div class="about-text-col fade-in-right">
+          <h3>IT Student | Aspiring Cybersecurity Professional</h3>
+          <p>
+            I am currently studying <strong>Information Technology</strong> at <strong>Tshwane University of Technology (TUT)</strong>,
+            specialising in <strong>Network Engineering</strong> and <strong>Cybersecurity</strong>.
+          </p>
+          <p>
+            I enjoy solving complex technical challenges and continuously expanding my knowledge across software development,
+            networking, and information security. My academic journey has given me a solid foundation in both theory and
+            practical application.
+          </p>
+          <p>
+            I aspire to become a skilled cybersecurity professional who can design and defend robust network architectures
+            while also developing practical software solutions that solve real-world problems.
+          </p>
+          <div class="about-details">
+            <div class="detail-item">
+              <i class="fas fa-graduation-cap"></i>
+              <div><strong>University</strong><span>Tshwane University of Technology</span></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div><strong>Location</strong><span>South Africa</span></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-envelope"></i>
+              <div><strong>Email</strong><span>ktebele59@gmail.com</span></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-phone"></i>
+              <div><strong>Phone</strong><span>083 691 2797</span></div>
+            </div>
+          </div>
+          <a href="assets/Katlego_Tebele_CV.pdf" download class="btn btn-primary" aria-label="Download CV">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="section section-dark" aria-labelledby="skills-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">What I know</p>
+        <h2 id="skills-heading" class="section-title">My <span class="highlight">Skills</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="skills-tabs" role="tablist" aria-label="Skill categories">
+        <button class="skill-tab active" role="tab" aria-selected="true"  data-tab="programming"><i class="fas fa-code"></i> Programming</button>
+        <button class="skill-tab"        role="tab" aria-selected="false" data-tab="networking"><i class="fas fa-network-wired"></i> Networking</button>
+        <button class="skill-tab"        role="tab" aria-selected="false" data-tab="cybersecurity"><i class="fas fa-shield-alt"></i> Cybersecurity</button>
+        <button class="skill-tab"        role="tab" aria-selected="false" data-tab="cloud"><i class="fas fa-cloud"></i> Cloud</button>
+        <button class="skill-tab"        role="tab" aria-selected="false" data-tab="tools"><i class="fas fa-tools"></i> Tools</button>
+      </div>
+
+      <!-- Programming -->
+      <div class="skill-panel active" id="tab-programming" role="tabpanel">
+        <div class="skills-grid">
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fab fa-java"></i></div><h4>Java</h4><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div><span class="skill-pct">85%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-cube"></i></div><h4>OOP</h4><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div><span class="skill-pct">80%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-window-restore"></i></div><h4>Java Swing</h4><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div><span class="skill-pct">75%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-database"></i></div><h4>SQL</h4><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div><span class="skill-pct">70%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fab fa-html5"></i></div><h4>HTML</h4><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div><span class="skill-pct">80%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fab fa-css3-alt"></i></div><h4>CSS</h4><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div><span class="skill-pct">75%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fab fa-js-square"></i></div><h4>JavaScript</h4><div class="skill-bar"><div class="skill-fill" data-width="40"></div></div><span class="skill-pct">40% <em>(Learning)</em></span></div>
+        </div>
+      </div>
+
+      <!-- Networking -->
+      <div class="skill-panel" id="tab-networking" role="tabpanel" hidden>
+        <div class="skills-grid">
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-project-diagram"></i></div><h4>Network Design</h4><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div><span class="skill-pct">75%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-sitemap"></i></div><h4>TCP/IP</h4><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div><span class="skill-pct">80%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-route"></i></div><h4>Routing</h4><div class="skill-bar"><div class="skill-fill" data-width="72"></div></div><span class="skill-pct">72%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-random"></i></div><h4>Switching</h4><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div><span class="skill-pct">70%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-network-wired"></i></div><h4>LAN/WAN</h4><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div><span class="skill-pct">75%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-wrench"></i></div><h4>Troubleshooting</h4><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div><span class="skill-pct">78%</span></div>
+        </div>
+      </div>
+
+      <!-- Cybersecurity -->
+      <div class="skill-panel" id="tab-cybersecurity" role="tabpanel" hidden>
+        <div class="skills-grid">
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-shield-alt"></i></div><h4>Network Security</h4><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div><span class="skill-pct">70%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-fire-alt"></i></div><h4>Firewalls</h4><div class="skill-bar"><div class="skill-fill" data-width="65"></div></div><span class="skill-pct">65%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-exclamation-triangle"></i></div><h4>Risk Assessment</h4><div class="skill-bar"><div class="skill-fill" data-width="68"></div></div><span class="skill-pct">68%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-user-lock"></i></div><h4>IAM</h4><div class="skill-bar"><div class="skill-fill" data-width="65"></div></div><span class="skill-pct">65%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-shield-check"></i></div><h4>Security Best Practices</h4><div class="skill-bar"><div class="skill-fill" data-width="72"></div></div><span class="skill-pct">72%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-lock"></i></div><h4>Zero Trust</h4><div class="skill-bar"><div class="skill-fill" data-width="60"></div></div><span class="skill-pct">60%</span></div>
+        </div>
+      </div>
+
+      <!-- Cloud -->
+      <div class="skill-panel" id="tab-cloud" role="tabpanel" hidden>
+        <div class="skills-grid">
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fab fa-microsoft"></i></div><h4>Microsoft Azure</h4><div class="skill-bar"><div class="skill-fill" data-width="65"></div></div><span class="skill-pct">65%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-layer-group"></i></div><h4>Azure Resource Manager</h4><div class="skill-bar"><div class="skill-fill" data-width="60"></div></div><span class="skill-pct">60%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-bolt"></i></div><h4>Azure Functions</h4><div class="skill-bar"><div class="skill-fill" data-width="55"></div></div><span class="skill-pct">55%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-hdd"></i></div><h4>Blob Storage</h4><div class="skill-bar"><div class="skill-fill" data-width="60"></div></div><span class="skill-pct">60%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-user-shield"></i></div><h4>RBAC</h4><div class="skill-bar"><div class="skill-fill" data-width="62"></div></div><span class="skill-pct">62%</span></div>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div class="skill-panel" id="tab-tools" role="tabpanel" hidden>
+        <div class="skills-grid">
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-laptop-code"></i></div><h4>NetBeans</h4><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div><span class="skill-pct">80%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-brain"></i></div><h4>IntelliJ IDEA</h4><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div><span class="skill-pct">75%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fab fa-git-alt"></i></div><h4>Git</h4><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div><span class="skill-pct">70%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fab fa-github"></i></div><h4>GitHub</h4><div class="skill-bar"><div class="skill-fill" data-width="72"></div></div><span class="skill-pct">72%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-code"></i></div><h4>VS Code</h4><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div><span class="skill-pct">78%</span></div>
+          <div class="skill-card fade-in"><div class="skill-icon"><i class="fas fa-network-wired"></i></div><h4>Cisco Packet Tracer</h4><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div><span class="skill-pct">75%</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="section" aria-labelledby="projects-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">What I've built</p>
+        <h2 id="projects-heading" class="section-title">My <span class="highlight">Projects</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card fade-in" aria-label="Dentist Payment Verification System project">
+          <div class="project-card-header">
+            <div class="project-icon"><i class="fas fa-tooth"></i></div>
+            <div class="project-links">
+              <a href="#" aria-label="View code on GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" aria-label="View live demo" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Dentist Payment Verification System</h3>
+          <p>A Java desktop application designed to help dental practices automatically verify client payments using client ID numbers. Reduces manual proof-of-payment verification and improves administrative efficiency.</p>
+          <div class="project-tech">
+            <span>Java</span><span>Swing</span><span>File Handling</span><span>OOP</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card fade-in" aria-label="Student Management System project">
+          <div class="project-card-header">
+            <div class="project-icon"><i class="fas fa-user-graduate"></i></div>
+            <div class="project-links">
+              <a href="#" aria-label="View code on GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" aria-label="View live demo" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Student Management System</h3>
+          <p>A Java application for managing student records, registrations, and academic information. Streamlines administrative tasks for educational institutions.</p>
+          <div class="project-tech">
+            <span>Java</span><span>OOP</span><span>SQL</span><span>Swing</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card fade-in" aria-label="Networking Labs project">
+          <div class="project-card-header">
+            <div class="project-icon"><i class="fas fa-network-wired"></i></div>
+            <div class="project-links">
+              <a href="#" aria-label="View code on GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Networking Labs</h3>
+          <p>A collection of networking projects demonstrating routing, switching, subnetting, VLANs, and network troubleshooting. Designed and simulated using Cisco Packet Tracer.</p>
+          <div class="project-tech">
+            <span>Cisco Packet Tracer</span><span>VLANs</span><span>Routing</span><span>Subnetting</span>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card fade-in" aria-label="Cybersecurity Practice project">
+          <div class="project-card-header">
+            <div class="project-icon"><i class="fas fa-shield-alt"></i></div>
+            <div class="project-links">
+              <a href="#" aria-label="View code on GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Cybersecurity Practice</h3>
+          <p>Practical cybersecurity exercises focusing on network security, access control, and secure system configuration. Explores real-world defensive security techniques and best practices.</p>
+          <div class="project-tech">
+            <span>Network Security</span><span>Firewalls</span><span>IAM</span><span>Zero Trust</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION SECTION ===== -->
+  <section id="education" class="section section-dark" aria-labelledby="education-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Academic background</p>
+        <h2 id="education-heading" class="section-title">My <span class="highlight">Education</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-card glass">
+            <div class="timeline-header">
+              <h3>Information Technology</h3>
+              <span class="timeline-badge current">Current</span>
+            </div>
+            <h4 class="timeline-institution"><i class="fas fa-university"></i> Tshwane University of Technology</h4>
+            <p class="timeline-year"><i class="far fa-calendar-alt"></i> 4th Year &mdash; 2022 &ndash; Present</p>
+            <p class="timeline-desc">Specialising in Network Engineering and Cybersecurity. Gaining hands-on experience in network design, secure system architecture, Java development, cloud computing, and practical security principles.</p>
+            <div class="timeline-tags">
+              <span>Network Engineering</span>
+              <span>Cybersecurity</span>
+              <span>Java Development</span>
+              <span>Cloud Computing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS SECTION ===== -->
+  <section id="certifications" class="section" aria-labelledby="cert-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Credentials</p>
+        <h2 id="cert-heading" class="section-title">Certifi<span class="highlight">cations</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="cert-grid">
+
+        <div class="cert-card fade-in">
+          <div class="cert-icon azure"><i class="fab fa-microsoft"></i></div>
+          <h3>Microsoft Azure Fundamentals</h3>
+          <p>AZ-900</p>
+          <span class="cert-badge coming-soon">Coming Soon</span>
+        </div>
+
+        <div class="cert-card fade-in">
+          <div class="cert-icon cisco"><i class="fas fa-network-wired"></i></div>
+          <h3>Cisco CCNA</h3>
+          <p>Cisco Certified Network Associate</p>
+          <span class="cert-badge coming-soon">Coming Soon</span>
+        </div>
+
+        <div class="cert-card fade-in">
+          <div class="cert-icon comptia"><i class="fas fa-shield-alt"></i></div>
+          <h3>CompTIA A+</h3>
+          <p>IT Support & Hardware Fundamentals</p>
+          <span class="cert-badge earned">Certified ✓</span>
+
+          <a href="assets/Certificate.pdf"
+          target="_blank"
+          class="btn btn-outline">
+          View Certificate
+          </a>
+        </div>
+
+        <div class="cert-card fade-in">
+          <div class="cert-icon cyberops"><i class="fas fa-eye"></i></div>
+          <h3>Cisco CyberOps</h3>
+          <p>Cisco Certified CyberOps Associate</p>
+          <span class="cert-badge coming-soon">Coming Soon</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE SECTION ===== -->
+  <section id="experience" class="section section-dark" aria-labelledby="exp-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Work history</p>
+        <h2 id="exp-heading" class="section-title">Experi<span class="highlight">ence</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="experience-wrapper fade-in">
+        <div class="exp-card glass">
+          <div class="exp-icon"><i class="fas fa-search"></i></div>
+          <div class="exp-content">
+            <h3>Seeking Internship &amp; Graduate Opportunities</h3>
+            <p class="exp-subtitle">Open to opportunities in Networking, Cybersecurity &amp; Software Development</p>
+            <p>
+              I am currently seeking internship and graduate opportunities where I can contribute, grow professionally,
+              and gain industry experience in networking, cybersecurity, and software development. I am eager to apply
+              my academic knowledge to real-world challenges and collaborate with experienced professionals.
+            </p>
+            <div class="exp-tags">
+              <span><i class="fas fa-network-wired"></i> Networking</span>
+              <span><i class="fas fa-shield-alt"></i> Cybersecurity</span>
+              <span><i class="fab fa-java"></i> Software Development</span>
+              <span><i class="fas fa-cloud"></i> Cloud</span>
+            </div>
+            <a href="mailto:ktebele59@gmail.com" class="btn btn-primary" aria-label="Get in touch via email">
+              <i class="fas fa-paper-plane"></i> Get In Touch
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Let's connect</p>
+        <h2 id="contact-heading" class="section-title">Contact <span class="highlight">Me</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info fade-in-left">
+          <h3>Let's work together</h3>
+          <p>I'm open to internship opportunities, collaborations, and conversations about technology. Feel free to reach out!</p>
+          <div class="contact-items">
+            <a href="mailto:ktebele59@gmail.com" class="contact-item" aria-label="Send email">
+              <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <span>ktebele59@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:0836912797" class="contact-item" aria-label="Call or WhatsApp">
+              <div class="contact-item-icon"><i class="fas fa-phone-alt"></i></div>
+              <div>
+                <strong>Phone / WhatsApp</strong>
+                <span>083 691 2797</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/katlego-tebele-234595308" target="_blank" rel="noopener noreferrer" class="contact-item" aria-label="LinkedIn profile">
+              <div class="contact-item-icon"><i class="fab fa-linkedin"></i></div>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>katlego-tebele-234595308</span>
+              </div>
+            </a>
+          </div>
+          <div class="contact-socials">
+            <a href="mailto:ktebele59@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/katlego-tebele-234595308" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="tel:0836912797" aria-label="Phone"><i class="fas fa-phone"></i></a>
+          </div>
+        </div>
+        <!-- Contact Form -->
+        <div class="contact-form-wrap fade-in-right">
+          <form id="contactForm" class="contact-form" novalidate aria-label="Contact form">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <div class="input-wrap">
+                <i class="fas fa-user"></i>
+                <input type="text" id="name" name="name" placeholder="Your full name" required aria-required="true" autocomplete="name" />
+              </div>
+              <span class="form-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <div class="input-wrap">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required aria-required="true" autocomplete="email" />
+              </div>
+              <span class="form-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <div class="input-wrap">
+                <i class="fas fa-tag"></i>
+                <input type="text" id="subject" name="subject" placeholder="What's this about?" required aria-required="true" />
+              </div>
+              <span class="form-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fas fa-comment-alt"></i>
+                <textarea id="message" name="message" rows="5" placeholder="Your message..." required aria-required="true"></textarea>
+              </div>
+              <span class="form-error" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" aria-label="Send message">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <div id="formSuccess" class="form-success" role="status" aria-live="polite" hidden>
+              <i class="fas fa-check-circle"></i> Message sent successfully!
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>KT<span class="logo-bracket">/&gt;</span>
+      </div>
+      <div class="footer-info">
+        <p class="footer-name">Katlego Tebele</p>
+        <p class="footer-sub">Information Technology Student</p>
+        <p class="footer-sub">Network Engineering &amp; Cybersecurity</p>
+      </div>
+      <div class="footer-socials">
+        <a href="mailto:ktebele59@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/katlego-tebele-234595308" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="tel:0836912797" aria-label="Phone"><i class="fas fa-phone"></i></a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Katlego Tebele &mdash; All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

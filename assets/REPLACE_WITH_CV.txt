@@ -1,0 +1,5 @@
+Place your CV PDF here and rename it to:
+  Katlego_Tebele_CV.pdf
+
+The "Download CV" button in the portfolio links to:
+  assets/Katlego_Tebele_CV.pdf
