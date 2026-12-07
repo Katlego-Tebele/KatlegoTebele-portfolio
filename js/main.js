@@ -103,10 +103,12 @@ document.getElementById('scrollTop')?.addEventListener('click', () => {
    ================================================ */
 const typedEl = document.getElementById('typedText');
 const phrases = [
-  '4th Year IT Student',
+  'Final-Year IT Student',
   'Network Engineering Enthusiast',
   'Cybersecurity Passionate',
+  'IT Professional in Development',
   'Java Developer',
+  'Web Developer',
   'Azure Cloud Explorer',
   'Problem Solver',
 ];
