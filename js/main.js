@@ -423,3 +423,58 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     }
   });
 });
+
+/* ================================================
+   FEATURED PROJECT — DETAILS TOGGLE
+   ================================================ */
+const detailsToggle = document.getElementById('detailsToggle');
+const detailsPanel  = document.getElementById('featuredDetails');
+
+detailsToggle?.addEventListener('click', () => {
+  const expanded = detailsPanel.hasAttribute('hidden');
+  if (expanded) {
+    detailsPanel.removeAttribute('hidden');
+  } else {
+    detailsPanel.setAttribute('hidden', '');
+  }
+  detailsToggle.setAttribute('aria-expanded', String(expanded));
+  const label = detailsToggle.querySelector('.toggle-label');
+  if (label) label.textContent = expanded ? 'Hide Project Details' : 'View Project Details';
+  const icon  = detailsToggle.querySelector('i');
+  if (icon) icon.className = expanded ? 'fas fa-chevron-up' : 'fas fa-list-ul';
+});
+
+/* ================================================
+   FEATURED PROJECT — IMAGE LIGHTBOX
+   ================================================ */
+const lightbox      = document.getElementById('lightbox');
+const lightboxClose = document.getElementById('lightboxClose');
+const topologyImage = document.getElementById('topologyImage');
+
+function openLightbox() {
+  if (!lightbox) return;
+  lightbox.hidden = false;
+  document.body.style.overflow = 'hidden';
+  lightboxClose?.focus();
+}
+
+function closeLightbox() {
+  if (!lightbox) return;
+  lightbox.hidden = true;
+  document.body.style.overflow = '';
+}
+
+topologyImage?.addEventListener('click', openLightbox);
+
+lightboxClose?.addEventListener('click', e => {
+  e.stopPropagation();
+  closeLightbox();
+});
+
+lightbox?.addEventListener('click', e => {
+  if (e.target === lightbox) closeLightbox();
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && lightbox && !lightbox.hidden) closeLightbox();
+});
