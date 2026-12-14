@@ -299,13 +299,6 @@ input, textarea { font-family: var(--font-main); }
   width: 100%;
 }
 .hero-text { flex: 1; max-width: 600px; }
-.hero-greeting {
-  font-size: 1rem; font-weight: 500;
-  color: var(--primary);
-  letter-spacing: 1px;
-  margin-bottom: 12px;
-  animation: slideDown 0.8s ease 0.2s both;
-}
 .hero-name {
   font-size: clamp(2rem, 5vw, 3.5rem);
   font-weight: 800; line-height: 1.15;
